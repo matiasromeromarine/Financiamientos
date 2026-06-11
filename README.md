@@ -1,4 +1,4 @@
-# Casificación de perfiles 
+# Clasificación de perfiles 
 Este proyecto tiene como objetivo analizar una base de datos de gobierno (https://sniiv.sedatu.gob.mx/Reporte/Datos_abiertos?) que incluye datos de financiamientos de viviendas en el año 2026. El propósito de la clasificación es poder agilizar el proceso de segmenttación de perfiles que buscan un financiamiento. las variables que se usaron provenientes de esta base de datos fueron: 
 
 - Sexo
